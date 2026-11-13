@@ -1,0 +1,688 @@
+{
+  "version": 2,
+  "revision": 1,
+  "updatedAt": "2026-11-10T00:00:00Z",
+  "libraries": [
+    {
+      "version": 1,
+      "id": "zh-hant",
+      "language": "zh-Hant",
+      "title": "繁體字庫",
+      "revision": 1,
+      "updatedAt": "2026-11-10T00:00:00Z",
+      "description": "獨立的示範詞句庫，可在本機管理頁新增、修改和更換圖片。",
+      "cards": [
+        {
+          "id": "bird",
+          "word": "小鳥",
+          "theme": "動物朋友",
+          "image": "images/bird.svg",
+          "source": "牛津《支援非華語學生學習套裝》2025–2026 公開宣傳頁中的常見詞；插圖為原創。https://www.oupchina.com.hk/education/pre-school/services/ncs-leaflet-25-26.pdf",
+          "kind": "word"
+        },
+        {
+          "id": "rabbit",
+          "word": "兔子",
+          "theme": "動物朋友",
+          "image": "images/rabbit.svg",
+          "source": "牛津《支援非華語學生學習套裝》2025–2026 公開宣傳頁中的常見詞；插圖為原創。https://www.oupchina.com.hk/education/pre-school/services/ncs-leaflet-25-26.pdf",
+          "kind": "word"
+        },
+        {
+          "id": "butterfly",
+          "word": "蝴蝶",
+          "theme": "動物朋友",
+          "image": "images/butterfly.svg",
+          "source": "牛津《支援非華語學生學習套裝》2025–2026 公開宣傳頁中的常見詞；插圖為原創。https://www.oupchina.com.hk/education/pre-school/services/ncs-leaflet-25-26.pdf",
+          "kind": "word"
+        },
+        {
+          "id": "frog",
+          "word": "青蛙",
+          "theme": "動物朋友",
+          "image": "images/frog.svg",
+          "source": "牛津《支援非華語學生學習套裝》2025–2026 公開宣傳頁中的常見詞；插圖為原創。https://www.oupchina.com.hk/education/pre-school/services/ncs-leaflet-25-26.pdf",
+          "kind": "word"
+        },
+        {
+          "id": "turtle",
+          "word": "烏龜",
+          "theme": "動物朋友",
+          "image": "images/turtle.svg",
+          "source": "牛津《支援非華語學生學習套裝》2025–2026 公開宣傳頁中的常見詞；插圖為原創。https://www.oupchina.com.hk/education/pre-school/services/ncs-leaflet-25-26.pdf",
+          "kind": "word"
+        },
+        {
+          "id": "snail",
+          "word": "蝸牛",
+          "theme": "動物朋友",
+          "image": "images/snail.svg",
+          "source": "牛津《支援非華語學生學習套裝》2025–2026 公開宣傳頁中的常見詞；插圖為原創。https://www.oupchina.com.hk/education/pre-school/services/ncs-leaflet-25-26.pdf",
+          "kind": "word"
+        },
+        {
+          "id": "bee",
+          "word": "蜜蜂",
+          "theme": "動物朋友",
+          "image": "images/bee.svg",
+          "source": "牛津《支援非華語學生學習套裝》2025–2026 公開宣傳頁中的常見詞；插圖為原創。https://www.oupchina.com.hk/education/pre-school/services/ncs-leaflet-25-26.pdf",
+          "kind": "word"
+        },
+        {
+          "id": "owl",
+          "word": "貓頭鷹",
+          "theme": "動物朋友",
+          "image": "images/owl.svg",
+          "source": "牛津《支援非華語學生學習套裝》2025–2026 公開宣傳頁中的常見詞；插圖為原創。https://www.oupchina.com.hk/education/pre-school/services/ncs-leaflet-25-26.pdf",
+          "kind": "word"
+        },
+        {
+          "id": "bag",
+          "word": "書包",
+          "theme": "生活用品",
+          "image": "images/bag.svg",
+          "source": "自行選取的常見生活詞語；插圖為原創。",
+          "kind": "word"
+        },
+        {
+          "id": "pencil",
+          "word": "鉛筆",
+          "theme": "生活用品",
+          "image": "images/pencil.svg",
+          "source": "自行選取的常見生活詞語；插圖為原創。",
+          "kind": "word"
+        },
+        {
+          "id": "cup",
+          "word": "杯子",
+          "theme": "生活用品",
+          "image": "images/cup.svg",
+          "source": "自行選取的常見生活詞語；插圖為原創。",
+          "kind": "word"
+        },
+        {
+          "id": "umbrella",
+          "word": "雨傘",
+          "theme": "生活用品",
+          "image": "images/umbrella.svg",
+          "source": "自行選取的常見生活詞語；插圖為原創。",
+          "kind": "word"
+        },
+        {
+          "id": "ball",
+          "word": "皮球",
+          "theme": "生活用品",
+          "image": "images/ball.svg",
+          "source": "自行選取的常見生活詞語；插圖為原創。",
+          "kind": "word"
+        },
+        {
+          "id": "chair",
+          "word": "椅子",
+          "theme": "生活用品",
+          "image": "images/chair.svg",
+          "source": "自行選取的常見生活詞語；插圖為原創。",
+          "kind": "word"
+        },
+        {
+          "id": "shoe",
+          "word": "鞋子",
+          "theme": "生活用品",
+          "image": "images/shoe.svg",
+          "source": "自行選取的常見生活詞語；插圖為原創。",
+          "kind": "word"
+        },
+        {
+          "id": "hat",
+          "word": "帽子",
+          "theme": "生活用品",
+          "image": "images/hat.svg",
+          "source": "自行選取的常見生活詞語；插圖為原創。",
+          "kind": "word"
+        },
+        {
+          "id": "sun",
+          "word": "太陽",
+          "theme": "身邊自然",
+          "image": "images/sun.svg",
+          "source": "自行選取的常見生活詞語；插圖為原創。",
+          "kind": "word"
+        },
+        {
+          "id": "moon",
+          "word": "月亮",
+          "theme": "身邊自然",
+          "image": "images/moon.svg",
+          "source": "自行選取的常見生活詞語；插圖為原創。",
+          "kind": "word"
+        },
+        {
+          "id": "star",
+          "word": "星星",
+          "theme": "身邊自然",
+          "image": "images/star.svg",
+          "source": "自行選取的常見生活詞語；插圖為原創。",
+          "kind": "word"
+        },
+        {
+          "id": "cloud",
+          "word": "雲朵",
+          "theme": "身邊自然",
+          "image": "images/cloud.svg",
+          "source": "自行選取的常見生活詞語；插圖為原創。",
+          "kind": "word"
+        },
+        {
+          "id": "tree",
+          "word": "大樹",
+          "theme": "身邊自然",
+          "image": "images/tree.svg",
+          "source": "自行選取的常見生活詞語；插圖為原創。",
+          "kind": "word"
+        },
+        {
+          "id": "flower",
+          "word": "花朵",
+          "theme": "身邊自然",
+          "image": "images/flower.svg",
+          "source": "自行選取的常見生活詞語；插圖為原創。",
+          "kind": "word"
+        },
+        {
+          "id": "leaf",
+          "word": "樹葉",
+          "theme": "身邊自然",
+          "image": "images/leaf.svg",
+          "source": "自行選取的常見生活詞語；插圖為原創。",
+          "kind": "word"
+        },
+        {
+          "id": "apple",
+          "word": "蘋果",
+          "theme": "身邊自然",
+          "image": "images/apple.svg",
+          "source": "自行選取的常見生活詞語；插圖為原創。",
+          "kind": "word"
+        },
+        {
+          "id": "sentence-bird",
+          "word": "我看見小鳥。",
+          "kind": "sentence",
+          "theme": "生活句子",
+          "image": "images/bird.svg",
+          "source": "自行編寫的示範句子。"
+        },
+        {
+          "id": "sentence-apple",
+          "word": "我喜歡吃蘋果。",
+          "kind": "sentence",
+          "theme": "生活句子",
+          "image": "images/apple.svg",
+          "source": "自行編寫的示範句子。"
+        },
+        {
+          "id": "sentence-bag",
+          "word": "這是我的書包。",
+          "kind": "sentence",
+          "theme": "生活句子",
+          "image": "images/bag.svg",
+          "source": "自行編寫的示範句子。"
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "id": "zh-hans",
+      "language": "zh-Hans",
+      "title": "简体字库",
+      "revision": 1,
+      "updatedAt": "2026-11-10T00:00:00Z",
+      "description": "獨立的示範詞句庫，可在本機管理頁新增、修改和更換圖片。",
+      "cards": [
+        {
+          "id": "bird",
+          "word": "小鸟",
+          "theme": "动物朋友",
+          "image": "images/bird.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "rabbit",
+          "word": "兔子",
+          "theme": "动物朋友",
+          "image": "images/rabbit.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "butterfly",
+          "word": "蝴蝶",
+          "theme": "动物朋友",
+          "image": "images/butterfly.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "frog",
+          "word": "青蛙",
+          "theme": "动物朋友",
+          "image": "images/frog.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "turtle",
+          "word": "乌龟",
+          "theme": "动物朋友",
+          "image": "images/turtle.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "snail",
+          "word": "蜗牛",
+          "theme": "动物朋友",
+          "image": "images/snail.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "bee",
+          "word": "蜜蜂",
+          "theme": "动物朋友",
+          "image": "images/bee.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "owl",
+          "word": "猫头鹰",
+          "theme": "动物朋友",
+          "image": "images/owl.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "bag",
+          "word": "书包",
+          "theme": "生活用品",
+          "image": "images/bag.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "pencil",
+          "word": "铅笔",
+          "theme": "生活用品",
+          "image": "images/pencil.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "cup",
+          "word": "杯子",
+          "theme": "生活用品",
+          "image": "images/cup.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "umbrella",
+          "word": "雨伞",
+          "theme": "生活用品",
+          "image": "images/umbrella.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "ball",
+          "word": "皮球",
+          "theme": "生活用品",
+          "image": "images/ball.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "chair",
+          "word": "椅子",
+          "theme": "生活用品",
+          "image": "images/chair.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "shoe",
+          "word": "鞋子",
+          "theme": "生活用品",
+          "image": "images/shoe.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "hat",
+          "word": "帽子",
+          "theme": "生活用品",
+          "image": "images/hat.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "sun",
+          "word": "太阳",
+          "theme": "身边自然",
+          "image": "images/sun.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "moon",
+          "word": "月亮",
+          "theme": "身边自然",
+          "image": "images/moon.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "star",
+          "word": "星星",
+          "theme": "身边自然",
+          "image": "images/star.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "cloud",
+          "word": "云朵",
+          "theme": "身边自然",
+          "image": "images/cloud.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "tree",
+          "word": "大树",
+          "theme": "身边自然",
+          "image": "images/tree.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "flower",
+          "word": "花朵",
+          "theme": "身边自然",
+          "image": "images/flower.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "leaf",
+          "word": "树叶",
+          "theme": "身边自然",
+          "image": "images/leaf.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "apple",
+          "word": "苹果",
+          "theme": "身边自然",
+          "image": "images/apple.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "sentence-bird",
+          "word": "我看见小鸟。",
+          "kind": "sentence",
+          "theme": "生活句子",
+          "image": "images/bird.svg",
+          "source": "自行編寫的示範句子。"
+        },
+        {
+          "id": "sentence-apple",
+          "word": "我喜欢吃苹果。",
+          "kind": "sentence",
+          "theme": "生活句子",
+          "image": "images/apple.svg",
+          "source": "自行編寫的示範句子。"
+        },
+        {
+          "id": "sentence-bag",
+          "word": "这是我的书包。",
+          "kind": "sentence",
+          "theme": "生活句子",
+          "image": "images/bag.svg",
+          "source": "自行編寫的示範句子。"
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "id": "english",
+      "language": "en",
+      "title": "English",
+      "revision": 1,
+      "updatedAt": "2026-11-10T00:00:00Z",
+      "description": "獨立的示範詞句庫，可在本機管理頁新增、修改和更換圖片。",
+      "cards": [
+        {
+          "id": "bird",
+          "word": "bird",
+          "theme": "Animals",
+          "image": "images/bird.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "rabbit",
+          "word": "rabbit",
+          "theme": "Animals",
+          "image": "images/rabbit.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "butterfly",
+          "word": "butterfly",
+          "theme": "Animals",
+          "image": "images/butterfly.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "frog",
+          "word": "frog",
+          "theme": "Animals",
+          "image": "images/frog.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "turtle",
+          "word": "turtle",
+          "theme": "Animals",
+          "image": "images/turtle.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "snail",
+          "word": "snail",
+          "theme": "Animals",
+          "image": "images/snail.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "bee",
+          "word": "bee",
+          "theme": "Animals",
+          "image": "images/bee.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "owl",
+          "word": "owl",
+          "theme": "Animals",
+          "image": "images/owl.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "bag",
+          "word": "school bag",
+          "theme": "Everyday things",
+          "image": "images/bag.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "pencil",
+          "word": "pencil",
+          "theme": "Everyday things",
+          "image": "images/pencil.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "cup",
+          "word": "cup",
+          "theme": "Everyday things",
+          "image": "images/cup.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "umbrella",
+          "word": "umbrella",
+          "theme": "Everyday things",
+          "image": "images/umbrella.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "ball",
+          "word": "ball",
+          "theme": "Everyday things",
+          "image": "images/ball.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "chair",
+          "word": "chair",
+          "theme": "Everyday things",
+          "image": "images/chair.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "shoe",
+          "word": "shoes",
+          "theme": "Everyday things",
+          "image": "images/shoe.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "hat",
+          "word": "hat",
+          "theme": "Everyday things",
+          "image": "images/hat.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "sun",
+          "word": "sun",
+          "theme": "Nature",
+          "image": "images/sun.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "moon",
+          "word": "moon",
+          "theme": "Nature",
+          "image": "images/moon.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "star",
+          "word": "star",
+          "theme": "Nature",
+          "image": "images/star.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "cloud",
+          "word": "cloud",
+          "theme": "Nature",
+          "image": "images/cloud.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "tree",
+          "word": "tree",
+          "theme": "Nature",
+          "image": "images/tree.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "flower",
+          "word": "flower",
+          "theme": "Nature",
+          "image": "images/flower.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "leaf",
+          "word": "leaf",
+          "theme": "Nature",
+          "image": "images/leaf.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "apple",
+          "word": "apple",
+          "theme": "Nature",
+          "image": "images/apple.svg",
+          "source": "自行整理的示範詞庫，並非牛津完整教材。",
+          "kind": "word"
+        },
+        {
+          "id": "sentence-bird",
+          "word": "I see a bird.",
+          "kind": "sentence",
+          "theme": "Everyday sentences",
+          "image": "images/bird.svg",
+          "source": "自行編寫的示範句子。"
+        },
+        {
+          "id": "sentence-apple",
+          "word": "I like apples.",
+          "kind": "sentence",
+          "theme": "Everyday sentences",
+          "image": "images/apple.svg",
+          "source": "自行編寫的示範句子。"
+        },
+        {
+          "id": "sentence-bag",
+          "word": "This is my school bag.",
+          "kind": "sentence",
+          "theme": "Everyday sentences",
+          "image": "images/bag.svg",
+          "source": "自行編寫的示範句子。"
+        }
+      ]
+    }
+  ]
+}

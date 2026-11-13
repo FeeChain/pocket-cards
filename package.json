@@ -1,0 +1,14 @@
+{
+  "name": "pocket-cards",
+  "version": "0.4.6",
+  "private": true,
+  "description": "Ad-free Android flashcards for Hong Kong kindergarten and early primary learners",
+  "license": "MIT",
+  "scripts": {
+    "test": "node tests/test_architecture.cjs && node tests/test_flows.cjs && python3 -B tests/test_backend.py"
+  },
+  "devDependencies": {
+    "fake-indexeddb": "6.2.4"
+  },
+  "engines": {"node": ">=22"}
+}

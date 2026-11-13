@@ -1,0 +1,5 @@
+OpenCC-js 1.4.2
+https://github.com/nk2028/opencc-js
+https://registry.npmjs.org/opencc-js/-/opencc-js-1.4.2.tgz
+sha512-EdcspgdROiCCZDM+jZR6Pa670xW+EW2QhctPBQ8gRjg6lrx4IHEl+2s+kt5izk/TkxVRgdWuFgaGkaEdIUfdaw==
+License: MIT AND Apache-2.0

@@ -1,0 +1,12 @@
+<!doctype html><html lang="zh-HK"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#244e40"><title>口袋字卡</title><link rel="icon" href="icon.svg"><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="mobile.css"><script defer src="catalog.js"></script><script defer src="learning-groups.js"></script><script defer src="device-store.js"></script><script defer src="sync-service.js"></script><script defer src="app.js"></script></head><body><div id="app"><p class="loading">正在打開字卡…</p></div><div id="toast" role="status" aria-live="polite"></div><dialog id="tools-dialog" aria-labelledby="settings-title">
+<button id="close-tools" class="icon-button close-dialog" aria-label="關閉">×</button>
+<h2 id="settings-title">設定</h2>
+<label class="picture-setting" for="show-pictures"><span>看卡時預設顯示圖片</span><input id="show-pictures" type="checkbox" aria-describedby="picture-setting-help"></label>
+<p id="picture-setting-help">關閉後先看字，點右邊可揭圖；翻到下一張會再次隱藏。</p>
+<p class="small">三種語言共用這個設定，重開 App 仍會保留。</p>
+<details class="backup-settings"><summary>資料備份</summary>
+<p>詞庫由電腦同步到這部裝置。學習組可在手機建立與修改，只保存在這部裝置，不會上傳到電腦。</p>
+<button id="export-groups" class="secondary">匯出備份</button>
+<label class="secondary file-label">匯入詞庫／備份<input id="import-file" type="file" accept="application/json,.json"></label>
+<p class="small">備份包含字卡、學習組、上次位置及圖片設定。匯入詞庫會合併已有內容，原有組不會被另一組取代。</p>
+</details><p><a href="credits.html">來源與分級說明</a></p><p class="small">口袋字卡 0.4.6</p></dialog><noscript>請啟用 JavaScript。</noscript></body></html>

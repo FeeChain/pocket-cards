@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "id": "everyday-demo",
+  "title": "生活字詞 · 示範字庫",
+  "description": "24 張繁體字卡，分為動物朋友、生活用品、身邊自然。全部自由選用，學習份量由家長安排。這是操作原型的示範資料，並非完整的牛津 K1／K2 字庫。",
+  "cards": [
+    {
+      "id": "bird",
+      "word": "小鳥",
+      "theme": "動物朋友",
+      "image": "images/bird.svg",
+      "source": "牛津《支援非華語學生學習套裝》2025–2026 公開宣傳頁中的常見詞；插圖為原創。https://www.oupchina.com.hk/education/pre-school/services/ncs-leaflet-25-26.pdf"
+    },
+    {
+      "id": "rabbit",
+      "word": "兔子",
+      "theme": "動物朋友",
+      "image": "images/rabbit.svg",
+      "source": "牛津《支援非華語學生學習套裝》2025–2026 公開宣傳頁中的常見詞；插圖為原創。https://www.oupchina.com.hk/education/pre-school/services/ncs-leaflet-25-26.pdf"
+    },
+    {
+      "id": "butterfly",
+      "word": "蝴蝶",
+      "theme": "動物朋友",
+      "image": "images/butterfly.svg",
+      "source": "牛津《支援非華語學生學習套裝》2025–2026 公開宣傳頁中的常見詞；插圖為原創。https://www.oupchina.com.hk/education/pre-school/services/ncs-leaflet-25-26.pdf"
+    },
+    {
+      "id": "frog",
+      "word": "青蛙",
+      "theme": "動物朋友",
+      "image": "images/frog.svg",
+      "source": "牛津《支援非華語學生學習套裝》2025–2026 公開宣傳頁中的常見詞；插圖為原創。https://www.oupchina.com.hk/education/pre-school/services/ncs-leaflet-25-26.pdf"
+    },
+    {
+      "id": "turtle",
+      "word": "烏龜",
+      "theme": "動物朋友",
+      "image": "images/turtle.svg",
+      "source": "牛津《支援非華語學生學習套裝》2025–2026 公開宣傳頁中的常見詞；插圖為原創。https://www.oupchina.com.hk/education/pre-school/services/ncs-leaflet-25-26.pdf"
+    },
+    {
+      "id": "snail",
+      "word": "蝸牛",
+      "theme": "動物朋友",
+      "image": "images/snail.svg",
+      "source": "牛津《支援非華語學生學習套裝》2025–2026 公開宣傳頁中的常見詞；插圖為原創。https://www.oupchina.com.hk/education/pre-school/services/ncs-leaflet-25-26.pdf"
+    },
+    {
+      "id": "bee",
+      "word": "蜜蜂",
+      "theme": "動物朋友",
+      "image": "images/bee.svg",
+      "source": "牛津《支援非華語學生學習套裝》2025–2026 公開宣傳頁中的常見詞；插圖為原創。https://www.oupchina.com.hk/education/pre-school/services/ncs-leaflet-25-26.pdf"
+    },
+    {
+      "id": "owl",
+      "word": "貓頭鷹",
+      "theme": "動物朋友",
+      "image": "images/owl.svg",
+      "source": "牛津《支援非華語學生學習套裝》2025–2026 公開宣傳頁中的常見詞；插圖為原創。https://www.oupchina.com.hk/education/pre-school/services/ncs-leaflet-25-26.pdf"
+    },
+    {
+      "id": "bag",
+      "word": "書包",
+      "theme": "生活用品",
+      "image": "images/bag.svg",
+      "source": "自行選取的常見生活詞語；插圖為原創。"
+    },
+    {
+      "id": "pencil",
+      "word": "鉛筆",
+      "theme": "生活用品",
+      "image": "images/pencil.svg",
+      "source": "自行選取的常見生活詞語；插圖為原創。"
+    },
+    {
+      "id": "cup",
+      "word": "杯子",
+      "theme": "生活用品",
+      "image": "images/cup.svg",
+      "source": "自行選取的常見生活詞語；插圖為原創。"
+    },
+    {
+      "id": "umbrella",
+      "word": "雨傘",
+      "theme": "生活用品",
+      "image": "images/umbrella.svg",
+      "source": "自行選取的常見生活詞語；插圖為原創。"
+    },
+    {
+      "id": "ball",
+      "word": "皮球",
+      "theme": "生活用品",
+      "image": "images/ball.svg",
+      "source": "自行選取的常見生活詞語；插圖為原創。"
+    },
+    {
+      "id": "chair",
+      "word": "椅子",
+      "theme": "生活用品",
+      "image": "images/chair.svg",
+      "source": "自行選取的常見生活詞語；插圖為原創。"
+    },
+    {
+      "id": "shoe",
+      "word": "鞋子",
+      "theme": "生活用品",
+      "image": "images/shoe.svg",
+      "source": "自行選取的常見生活詞語；插圖為原創。"
+    },
+    {
+      "id": "hat",
+      "word": "帽子",
+      "theme": "生活用品",
+      "image": "images/hat.svg",
+      "source": "自行選取的常見生活詞語；插圖為原創。"
+    },
+    {
+      "id": "sun",
+      "word": "太陽",
+      "theme": "身邊自然",
+      "image": "images/sun.svg",
+      "source": "自行選取的常見生活詞語；插圖為原創。"
+    },
+    {
+      "id": "moon",
+      "word": "月亮",
+      "theme": "身邊自然",
+      "image": "images/moon.svg",
+      "source": "自行選取的常見生活詞語；插圖為原創。"
+    },
+    {
+      "id": "star",
+      "word": "星星",
+      "theme": "身邊自然",
+      "image": "images/star.svg",
+      "source": "自行選取的常見生活詞語；插圖為原創。"
+    },
+    {
+      "id": "cloud",
+      "word": "雲朵",
+      "theme": "身邊自然",
+      "image": "images/cloud.svg",
+      "source": "自行選取的常見生活詞語；插圖為原創。"
+    },
+    {
+      "id": "tree",
+      "word": "大樹",
+      "theme": "身邊自然",
+      "image": "images/tree.svg",
+      "source": "自行選取的常見生活詞語；插圖為原創。"
+    },
+    {
+      "id": "flower",
+      "word": "花朵",
+      "theme": "身邊自然",
+      "image": "images/flower.svg",
+      "source": "自行選取的常見生活詞語；插圖為原創。"
+    },
+    {
+      "id": "leaf",
+      "word": "樹葉",
+      "theme": "身邊自然",
+      "image": "images/leaf.svg",
+      "source": "自行選取的常見生活詞語；插圖為原創。"
+    },
+    {
+      "id": "apple",
+      "word": "蘋果",
+      "theme": "身邊自然",
+      "image": "images/apple.svg",
+      "source": "自行選取的常見生活詞語；插圖為原創。"
+    }
+  ]
+}
